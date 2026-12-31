@@ -408,17 +408,17 @@ footer {
 /* Profile Picture Styling */
 
 .profile-circle {
-    width: 280px;
-    height: 280px;
+    width: 180px;
+    height: 180px;
     border-radius: 50%;
     overflow: hidden;
-    border: 5px solid #8b5cf6;
-    box-shadow: 0 0 25px rgba(139, 92, 246, 0.4);
+    border: 4px solid #8b5cf6;
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
 }
 
 .profile-circle img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: center;
     display: block;
 }
